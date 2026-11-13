@@ -395,6 +395,13 @@
     },
     "done": true
   },
+  "enderioconduits:root": {
+    "criteria": {
+      "inv_changed-enderio:gravel": "2026-11-13 16:29:45 -0300",
+      "inv_changed-enderio:clay": "2026-11-13 18:11:05 -0300"
+    },
+    "done": false
+  },
   "minecraft:recipes/decorations/magenta_carpet": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -409,7 +416,7 @@
   },
   "itemcollectors:recipes/advanced_collector": {
     "criteria": {
-      "has_the_recipe": "2026-10-25 21:37:44 -0300"
+      "has_the_recipe": "2026-11-13 16:43:08 -0300"
     },
     "done": true
   },
@@ -641,6 +648,12 @@
     },
     "done": true
   },
+  "pyrotech:root": {
+    "criteria": {
+      "mod_item": "2026-11-13 16:14:39 -0300"
+    },
+    "done": true
+  },
   "vanillafoodpantry:recipes/misc/seed_drying_paper": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -719,6 +732,12 @@
     },
     "done": true
   },
+  "pyrotech:dried_plant_fibers": {
+    "criteria": {
+      "dried_plant_fibers": "2026-11-13 16:22:05 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/light_blue_stained_glass": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -740,6 +759,12 @@
   "minecraft:recipes/decorations/blue_stained_glass_pane": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "roots:stalicripe": {
+    "criteria": {
+      "book": "2026-11-13 17:15:06 -0300"
     },
     "done": true
   },
@@ -808,6 +833,13 @@
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
     },
     "done": true
+  },
+  "roots:all_the_herbs_3": {
+    "criteria": {
+      "terra_moss": "2026-11-13 16:46:36 -0300",
+      "stalicripe": "2026-11-13 17:15:06 -0300"
+    },
+    "done": false
   },
   "minecraft:recipes/misc/leather": {
     "criteria": {
@@ -908,6 +940,12 @@
   "minecraft:recipes/building_blocks/gray_concrete_powder": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "roots:pyre": {
+    "criteria": {
+      "book": "2026-11-13 17:10:10 -0300"
     },
     "done": true
   },
@@ -1289,6 +1327,12 @@
     },
     "done": true
   },
+  "pyrotech:cobblestone": {
+    "criteria": {
+      "cobblestone": "2026-11-13 16:47:40 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/brick_slab": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -1583,6 +1627,12 @@
     },
     "done": true
   },
+  "vanillafoodpantry:vanillafoodpantry/getthemeats": {
+    "criteria": {
+      "axe_craftable": "2026-11-13 16:57:04 -0300"
+    },
+    "done": false
+  },
   "minecraft:recipes/decorations/sign": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -1619,6 +1669,12 @@
     },
     "done": true
   },
+  "roots:terra_moss": {
+    "criteria": {
+      "book": "2026-11-13 16:46:36 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/red_dye_from_beetroot": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -1637,15 +1693,33 @@
     },
     "done": true
   },
+  "roots:staff": {
+    "criteria": {
+      "book": "2026-11-13 17:25:33 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/gold_nugget": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
     },
     "done": true
   },
+  "pyrotech:tools_crude": {
+    "criteria": {
+      "pickaxe": "2026-11-13 16:30:03 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/bucket": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "pyrotech:pickaxe": {
+    "criteria": {
+      "flint": "2026-11-13 16:58:07 -0300"
     },
     "done": true
   },
@@ -1772,6 +1846,12 @@
   "minecraft:recipes/decorations/orange_carpet": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2026-11-13 16:47:40 -0300"
     },
     "done": true
   },
@@ -2039,6 +2119,12 @@
     },
     "done": true
   },
+  "minecraft:story/upgrade_tools": {
+    "criteria": {
+      "stone_pickaxe": "2026-11-13 18:05:47 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/diamond_helmet": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -2095,7 +2181,7 @@
   },
   "itemcollectors:recipes/basic_collector": {
     "criteria": {
-      "has_the_recipe": "2026-10-25 21:37:44 -0300"
+      "recipe_condition": "2026-11-13 16:43:07 -0300"
     },
     "done": true
   },
@@ -2144,6 +2230,12 @@
   "minecraft:recipes/building_blocks/brown_wool": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "pyrotech:crafting_table": {
+    "criteria": {
+      "item": "2026-11-13 16:36:00 -0300"
     },
     "done": true
   },
@@ -2273,6 +2365,12 @@
     },
     "done": true
   },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-11-13 16:36:00 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/slime_ball": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -2288,6 +2386,12 @@
   "vanillafoodpantry:recipes/misc/seeds_from_wheat": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2026-11-13 17:37:24 -0300"
     },
     "done": true
   },
@@ -2570,6 +2674,12 @@
   "minecraft:recipes/building_blocks/nether_brick": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "pyrotech:granite_anvil": {
+    "criteria": {
+      "anvil": "2026-11-13 16:46:34 -0300"
     },
     "done": true
   },
