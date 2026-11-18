@@ -404,9 +404,10 @@
   "enderioconduits:root": {
     "criteria": {
       "inv_changed-enderio:gravel": "2026-11-13 16:29:45 -0300",
-      "inv_changed-enderio:clay": "2026-11-13 18:11:05 -0300"
+      "inv_changed-enderio:clay": "2026-11-13 18:11:05 -0300",
+      "inv_changed-enderio:sand": "2026-11-18 15:19:43 -0300"
     },
-    "done": false
+    "done": true
   },
   "minecraft:recipes/decorations/magenta_carpet": {
     "criteria": {
@@ -435,6 +436,12 @@
   "minecraft:recipes/building_blocks/sandstone_slab": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
+    },
+    "done": true
+  },
+  "pyrotech:stone_slab": {
+    "criteria": {
+      "anvil": "2026-11-18 16:06:13 -0300"
     },
     "done": true
   },
@@ -636,6 +643,12 @@
     },
     "done": true
   },
+  "vanillafoodpantry:vanillafoodpantry/gelodrive": {
+    "criteria": {
+      "apple_gelo": "2026-11-18 15:32:35 -0300"
+    },
+    "done": false
+  },
   "minecraft:recipes/decorations/jungle_fence": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -762,6 +775,12 @@
     },
     "done": true
   },
+  "tetra:upgrades/workbench": {
+    "criteria": {
+      "hammer": "2026-11-18 15:17:00 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/light_blue_stained_glass": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -816,6 +835,12 @@
     },
     "done": true
   },
+  "pyrotech:bellows": {
+    "criteria": {
+      "crucible": "2026-11-18 16:06:19 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/purple_bed": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -846,6 +871,12 @@
     },
     "done": true
   },
+  "pyrotech:stone_brick": {
+    "criteria": {
+      "crucible": "2026-11-18 14:49:08 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/magenta_dye_from_lapis_red_pink": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -866,6 +897,7 @@
   },
   "roots:all_the_herbs_3": {
     "criteria": {
+      "wildroot": "2026-11-18 16:17:23 -0300",
       "terra_moss": "2026-11-13 16:46:36 -0300",
       "stalicripe": "2026-11-13 17:15:06 -0300"
     },
@@ -1518,6 +1550,12 @@
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
     },
     "done": true
+  },
+  "pyrotech:stone_machines": {
+    "criteria": {
+      "kiln": "2026-11-18 14:51:30 -0300"
+    },
+    "done": false
   },
   "minecraft:recipes/building_blocks/pillar_quartz_block": {
     "criteria": {
@@ -2257,6 +2295,12 @@
     },
     "done": true
   },
+  "roots:wildroot": {
+    "criteria": {
+      "book": "2026-11-18 16:17:23 -0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/pink_dye_from_peony": {
     "criteria": {
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
@@ -2412,6 +2456,12 @@
       "has_the_recipe": "2026-10-25 21:37:44 -0300"
     },
     "done": true
+  },
+  "roots:renewable_renaissance": {
+    "criteria": {
+      "wildroot": "2026-11-18 16:17:44 -0300"
+    },
+    "done": false
   },
   "minecraft:recipes/building_blocks/jungle_wooden_slab": {
     "criteria": {
